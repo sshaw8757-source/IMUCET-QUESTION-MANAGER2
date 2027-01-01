@@ -1,0 +1,4 @@
+-- Reference only: your existing Supabase schema is unchanged.
+-- The supplied schema already creates public.questions with the columns
+-- used by this Worker. Do not rerun this file unless you intentionally
+-- need to recreate/verify the original table.
